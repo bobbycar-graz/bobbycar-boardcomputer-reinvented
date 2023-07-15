@@ -25,7 +25,7 @@ The idea is to split the old board-computer into multiple parts:
 1. The entertainment system
 2. The input system
 
-The input system will feature a ~non-~ESP MCU ~(Arduino, STM,... *TBD*)~ that has some config options to modify the control behavior. It will make some calculations based on config and send the result via CAN to the motor-controllers.
+The input system will feature a ~non-~ ESP MCU ~(Arduino, STM,... *TBD*)~ that has some config options to modify the control behavior. It will make some calculations based on config and send the result via CAN to the motor-controllers.
 
 The entertainment system will only receive CAN-Messages, which will then be displayed or relayed to the cloud. It will also have a USB-C port for flashing the firmware. The entertainment system will be based on ESP32-S3. We will continue to use the display from the old board-computer (ILI9341 320x240).
 
